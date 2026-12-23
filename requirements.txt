@@ -2,7 +2,7 @@ absl-py==2.1.0
 annotated-types==0.7.0
 anyio==4.14.2
 cachetools==5.5.0
-certifi==2024.8.30
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2024.8.30/426fb3f7-3c24-497e-9cbc-adf49743df64/279653dc-6830-45d0-9e0c-c48a5efdb524/certifi-2024.8.30-py3-none-any.whl#sha256=fe98715285b862f73dba87d4363f00bf550b7a2f1f8b44b31c67385caa8f98b1
 charset-normalizer==3.4.0
 coverage==7.6.9
 distro==1.9.0
